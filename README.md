@@ -6,8 +6,7 @@ A modern and responsive **Music Player** built using **HTML, CSS, and JavaScript
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** https://your-live-link-here
-
+🔗 **Live Website:** https://music-player-omega-ebon.vercel.app/
 
 ---
 
@@ -70,7 +69,7 @@ Music-Player/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/music-player.git
+git clone https://github.com/bs-bhaskar/music-player.git
 ```
 
 2. Open the project folder.
